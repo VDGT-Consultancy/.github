@@ -27,7 +27,7 @@ Check out our [contribution guidelines](CONTRIBUTING.md) to get started.
 
 ## 📫 Contact
 - 🌐 Website: [yourwebsite.com](https://yourwebsite.com)  
-- ✉️ Email: jurre@vdgtconsultancy.be 
+- ✉️ Email: info@vdgtconsultancy.be 
 - 💬 Socials: [Twitter](https://twitter.com/yourhandle) | [LinkedIn](https://www.linkedin.com/in/jurreterpstra/)
 
 ---
